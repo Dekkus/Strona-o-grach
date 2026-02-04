@@ -1,0 +1,55 @@
+body {
+  font-family: 'Arial Black', Arial, sans-serif;
+  background: linear-gradient(135deg, #ff0000, #ff9900, #ffff00, #00ff00, #00ffff, #0000ff, #9900ff);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: white;
+  text-align: center;
+}
+
+#szukaj, input[name="username"], button {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+button {
+  background-color: #ff0044;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff77aa;
+}
+
+#lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.karta {
+  background-color: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px;
+  width: 220px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+  transition: transform 0.3s;
+}
+
+.karta:hover {
+  transform: scale(1.05);
+}
+
+#cytat {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px black;
+}
